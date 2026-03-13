@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  color: #1a1a1a;
+}
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.top-bar {
+  background: #0d253f;
+  color: #fff;
+  padding: 14px 20px;
+}
+.top-bar h1 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+main {
+  flex: 1;
+  padding: 20px;
+}
+.search-section input {
+  width: 100%;
+  max-width: 460px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+}
+.movie-list h2,
+.movie-details h2 {
+  margin-top: 0;
+}
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+.movie-card {
+  background: #fff;
+  border: 1px solid #dbe6f0;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  transition:
+    transform 0.14s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.movie-card:hover {
+  transform: translateY(-2px);
+  border-color: #90b0d8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.movie-card.selected {
+  border-color: #1b4f88;
+  box-shadow: 0 0 0 2px rgba(27, 79, 136, 0.15);
+}
+.movie-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+.movie-card p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+.movie-card .poster {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  display: block;
+}
+.movie-card button {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #1e8fff;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.movie-card button:disabled {
+  background: #94a4b5;
+  cursor: not-allowed;
+}
+.movie-details {
+  background: #fff;
+  border: 1px solid #dbe6f0;
+  border-radius: 10px;
+  padding: 14px;
+}
+.movie-details > div p {
+  margin: 8px 0;
+}
+.movie-details .poster-large {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: block;
+}
+.movie-details button {
+  margin-top: 10px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #1a73e8;
+  color: #fff;
+  cursor: pointer;
+}
+.movie-details button:disabled {
+  background: #94a4b5;
+  cursor: not-allowed;
+}
+.booking-history {
+  margin-top: 20px;
+}
+.booking-history ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.booking-history li {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+.app-footer {
+  background: #f2f5f9;
+  color: #5f6776;
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 10px 0;
+}
+@media (max-width: 940px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
